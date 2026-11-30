@@ -22,7 +22,7 @@ Waiting:5. getNextLocation([[0,0,0,0], [0,0,0,0], [0,0,1,0], [0,0,0,2]]) should 
 
 */
 
-function getNextLocation(matrix) {
+export function getNextLocation(matrix) {
   const rows = matrix.length;
   const cols = matrix[0].length;
   let prev, curr;
