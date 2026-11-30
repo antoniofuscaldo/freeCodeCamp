@@ -25,7 +25,7 @@ Waiting:5. detectAI("The (excited) student was (coding) in the library.") should
 
 */
 
-function detectAI(text) {
+export function detectAI(text) {
   const dashes = (text.match(/-/g) || []).length;
   const parens = (text.match(/\(/g) || []).length;
   const longWords = (text.match(/[A-Za-z]+/g) || []).filter(
