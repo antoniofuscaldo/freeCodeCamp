@@ -18,6 +18,6 @@ Waiting:5. convertToKm(0.621371) should return 1.
 
 */
 
-function convertToKm(miles) {
+export function convertToKm(miles) {
   return +(miles * 1.60934).toFixed(2);
 }
