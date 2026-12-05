@@ -18,7 +18,7 @@ Waiting:4. countPermutations("freecodecamp") should return 39916800.
 
 */
 
-function countPermutations(str) {
+export function countPermutations(str) {
   const factorial = (n) => (n <= 1 ? 1 : n * factorial(n - 1));
   const counts = {};
 
