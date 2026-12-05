@@ -15,7 +15,7 @@ Waiting:4. difference([1, 3, 5, 7, 9], [1, 2, 3, 4, 5, 6, 7, 8, 9]) should retur
 
 */
 
-function difference(a, b) {
+export function difference(a, b) {
   const setA = new Set(a);
   const setB = new Set(b);
   const result = [];
