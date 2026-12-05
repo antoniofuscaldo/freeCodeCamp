@@ -16,6 +16,6 @@ Waiting:3. toSnake("freecodecampDailyChallenges") should return "freecodecamp_da
 
 */
 
-function toSnake(camel) {
+export function toSnake(camel) {
   return camel.replace(/[A-Z]/g, (c) => '_' + c.toLowerCase());
 }
