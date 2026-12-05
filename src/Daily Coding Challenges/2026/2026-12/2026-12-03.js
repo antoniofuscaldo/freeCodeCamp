@@ -26,7 +26,7 @@ Waiting:6. convertListItem("A. last invalid") should return "Invalid format".
 
 */
 
-function convertListItem(markdown) {
+export function convertListItem(markdown) {
   const match = markdown.match(/^ *([1-9]\d*)\. +(.+)$/);
   return match ? `<li>${match[2]}</li>` : 'Invalid format';
 }
