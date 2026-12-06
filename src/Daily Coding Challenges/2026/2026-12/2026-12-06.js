@@ -18,7 +18,7 @@ Waiting:6. formatDate("February 29, 1992") should return "1992-02-29".
 
 */
 
-function formatDate(dateString) {
+export function formatDate(dateString) {
   const months = [
     'January',
     'February',
