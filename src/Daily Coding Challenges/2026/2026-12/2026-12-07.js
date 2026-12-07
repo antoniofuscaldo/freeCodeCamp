@@ -16,7 +16,7 @@ Waiting:4. compressString("route route route route route route tee tee tee tee t
 
 */
 
-function compressString(sentence) {
+export function compressString(sentence) {
   const words = sentence.split(' ');
   const result = [];
   let count = 1;
